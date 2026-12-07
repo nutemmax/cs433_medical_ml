@@ -1,7 +1,9 @@
 # Coronary Heart Disease Prediction
 
 This repository contains our work for Project 1 in EPFL’s **CS-433 Machine Learning** course (Fall 2025).  
-The goal of this project is to predict the risk of coronary heart disease (CHD) using health, lifestyle, and demographic data from the Behavioral Risk Factor Surveillance System (**BRFSS**) - a large-scale U.S. health survey with over 300,000 individuals.
+The goal of this project is to predict the risk of coronary heart disease (CHD) using health, lifestyle, and demographic data from the Behavioral Risk Factor Surveillance System (**BRFSS**) - a large-scale U.S. health survey with over 300,000 individuals. 
+
+In accordance with the course requirements, all data processing and machine learning algorithms were implemented from scratch, without relying on pandas or dedicated machine learning libraries.
 
 ## Project Overview
 
